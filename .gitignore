@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+*.env.local
+dist/
+build/
+**/dist/
+**/build/
+*.log
+.DS_Store
+server/uploads/ 

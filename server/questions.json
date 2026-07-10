@@ -1,0 +1,22 @@
+[
+  {
+    "questionText": "What does GSTIN stand for?",
+    "questionType": "mcq",
+    "orderIndex": 3,
+    "options": [
+      { "text": "GST Identification Number", "isCorrect": true },
+      { "text": "GST Income Number", "isCorrect": false },
+      { "text": "Government Sales Tax ID Number", "isCorrect": false },
+      { "text": "General Service Tax Invoice Number", "isCorrect": false }
+    ]
+  },
+  {
+    "questionText": "Composition scheme is available only to service providers.",
+    "questionType": "true_false",
+    "orderIndex": 4,
+    "options": [
+      { "text": "True", "isCorrect": false },
+      { "text": "False", "isCorrect": true }
+    ]
+  }
+]
